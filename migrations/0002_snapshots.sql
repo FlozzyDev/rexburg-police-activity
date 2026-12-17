@@ -1,0 +1,5 @@
+CREATE TABLE snapshots (
+	key TEXT PRIMARY KEY,
+	json TEXT NOT NULL,
+	built TEXT NOT NULL
+);

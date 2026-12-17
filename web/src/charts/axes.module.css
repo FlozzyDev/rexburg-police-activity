@@ -1,0 +1,45 @@
+.svg {
+	display: block;
+	overflow: visible;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-variant-numeric: tabular-nums;
+}
+
+.grid {
+	stroke: var(--color-grid);
+	stroke-width: 1;
+	shape-rendering: crispEdges;
+}
+
+.baseline {
+	stroke: var(--color-ink);
+	stroke-width: var(--rule-section);
+	shape-rendering: crispEdges;
+}
+
+.guide {
+	stroke: var(--color-ink-secondary);
+	stroke-width: 1;
+	stroke-dasharray: 2 3;
+	shape-rendering: crispEdges;
+}
+
+.tick {
+	fill: var(--color-ink-secondary);
+}
+
+.label {
+	fill: var(--color-ink);
+	font-weight: 500;
+}
+
+.hit {
+	fill: transparent;
+	outline: none;
+}
+
+.plot {
+	position: relative;
+	min-width: 0;
+}

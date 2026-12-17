@@ -1,0 +1,97 @@
+.brush {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	margin: 0;
+}
+
+.caption,
+.summary {
+	max-width: var(--measure);
+	color: var(--color-ink-secondary);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+}
+
+.plot {
+	position: relative;
+	cursor: crosshair;
+	/* Vertical scrolling passes through; a sideways drag is the brush's. */
+	touch-action: pan-y;
+	user-select: none;
+}
+
+.column {
+	fill: var(--color-ink);
+}
+
+.outside {
+	opacity: var(--dim);
+}
+
+.hatch line {
+	stroke: var(--color-ink-secondary);
+	stroke-width: var(--rule-fine);
+}
+
+.unpublished {
+	fill: var(--color-ink);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	paint-order: stroke;
+	stroke: var(--color-page);
+	stroke-width: var(--label-halo);
+}
+
+.selection {
+	fill: none;
+	stroke: var(--color-ink);
+	stroke-width: var(--rule-section);
+	cursor: grab;
+}
+
+.other {
+	fill: none;
+	stroke: var(--color-ink-secondary);
+	stroke-width: var(--rule-fine);
+	stroke-dasharray: 3 3;
+}
+
+/* The hit area is wider than the line it draws, so an edge can be caught by a finger. */
+.handle {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	width: var(--space-5);
+	margin-inline-start: calc(var(--space-5) / -2);
+	cursor: ew-resize;
+	outline: none;
+}
+
+.handle::before {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: var(--space-3);
+	height: var(--space-6);
+	transform: translate(-50%, -50%);
+	border: var(--rule-section) solid var(--color-ink);
+	border-radius: var(--radius);
+	background: var(--color-page);
+}
+
+.handle:focus-visible::before {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: var(--focus-width);
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.handle {
+		width: var(--control-height);
+		margin-inline-start: calc(var(--control-height) / -2);
+	}
+}

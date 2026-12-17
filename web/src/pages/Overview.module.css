@@ -1,0 +1,63 @@
+.page {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-9);
+}
+
+/* The hero's room while the overview is on its way, so nothing below it jumps. */
+.reserve {
+	min-height: 100svh;
+}
+
+.failed {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-6);
+	padding-top: var(--space-4);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+}
+
+.strip {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 var(--space-4);
+}
+
+.strip span:first-child {
+	font-weight: 500;
+}
+
+.closing {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	padding-top: var(--space-3);
+	border-top: var(--rule-section) solid var(--color-rule);
+}
+
+.lines {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+}
+
+.lines a {
+	font-weight: 500;
+}
+
+.review {
+	max-width: var(--measure);
+	min-height: calc(var(--leading-body) * 2em);
+	font-size: var(--text-lead);
+	line-height: var(--leading-body);
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.lines a {
+		display: inline-flex;
+		align-items: center;
+		min-width: var(--control-height);
+		min-height: var(--control-height);
+	}
+}

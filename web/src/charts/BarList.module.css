@@ -1,0 +1,84 @@
+.plot {
+	position: relative;
+	min-width: 0;
+}
+
+.hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.list {
+	display: grid;
+	grid-template-columns: minmax(10rem, 16rem) 1fr;
+	gap: var(--space-2) var(--space-4);
+	padding: 0;
+	list-style: none;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-heading);
+	letter-spacing: var(--tracking-mono);
+}
+
+.row {
+	display: grid;
+	grid-column: 1 / -1;
+	grid-template-columns: subgrid;
+	align-items: center;
+	padding-block: var(--space-1);
+	cursor: default;
+	transition: opacity var(--duration-hover) var(--ease-enter);
+}
+
+.narrow {
+	grid-template-columns: 1fr;
+}
+
+.narrow .row {
+	gap: var(--space-1);
+}
+
+.name {
+	overflow-wrap: anywhere;
+	text-transform: uppercase;
+}
+
+.track {
+	--figure-room: 4.5rem;
+	display: flex;
+	align-items: center;
+	gap: var(--space-2);
+	min-width: 0;
+}
+
+.bar {
+	flex: none;
+	min-width: 2px;
+	height: var(--space-5);
+	border-radius: 0 var(--radius) var(--radius) 0;
+	transform-origin: left center;
+	transition: width var(--duration-filter) var(--ease-enter);
+}
+
+.figure {
+	color: var(--color-ink);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.dimmed .row:not(.active) {
+	opacity: var(--dim);
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.row {
+		min-height: var(--control-height);
+	}
+}

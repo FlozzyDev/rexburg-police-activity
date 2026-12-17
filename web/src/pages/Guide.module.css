@@ -1,0 +1,128 @@
+.reserve {
+	min-height: calc(var(--space-9) * 8);
+}
+
+.top {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-6);
+	margin-bottom: var(--space-7);
+}
+
+.method {
+	max-width: var(--measure);
+	margin-bottom: var(--space-6);
+	color: var(--color-ink-secondary);
+}
+
+.find {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: var(--space-3) var(--space-5);
+}
+
+/* The seven groups as a ledger index, a heavy rule above. */
+.index ul {
+	display: flex;
+	flex-direction: column;
+	padding: 0;
+	border-top: var(--rule-heavy) solid var(--color-rule);
+	list-style: none;
+}
+
+.index li {
+	border-bottom: var(--rule-fine) solid var(--color-rule);
+}
+
+.index a {
+	display: flex;
+	align-items: center;
+	gap: var(--space-3);
+	min-height: var(--control-height);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+.index a:hover {
+	text-decoration: underline;
+	text-underline-offset: var(--underline-offset);
+}
+
+.indexName {
+	flex: 1;
+}
+
+.indexCount {
+	color: var(--color-ink-secondary);
+	font-variant-numeric: tabular-nums;
+}
+
+.mark {
+	flex: none;
+	width: var(--mark-small);
+	height: var(--mark-small);
+	border-radius: var(--radius);
+}
+
+@media (min-width: 64rem) {
+	.top {
+		grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+		column-gap: calc(var(--grid-gap) * 4);
+	}
+}
+
+.status {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--control-height);
+	letter-spacing: var(--tracking-mono);
+	color: var(--color-ink-secondary);
+}
+
+.failed {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+	margin-bottom: var(--space-6);
+}
+
+.group {
+	scroll-margin-top: var(--space-9);
+}
+
+.group + .group {
+	margin-top: var(--space-8);
+}
+
+.description {
+	max-width: var(--measure);
+	margin-top: var(--space-3);
+	font-size: var(--text-lead);
+	line-height: var(--leading-heading);
+}
+
+.figures {
+	margin-top: var(--space-4);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	font-variant-numeric: tabular-nums;
+}
+
+.entries {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 75rem) {
+	.entries {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		column-gap: calc(var(--grid-gap) * 2);
+	}
+}

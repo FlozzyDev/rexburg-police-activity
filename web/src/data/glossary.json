@@ -1,0 +1,581 @@
+{
+	"method": "These summaries were written by reading samples of the synopses the department published under each classification in 2024 and 2026, spread across the period, together with simple counts of recurring words. They describe what is usually filed under each classification in this data; they are not official or legal definitions, and a report is a record of what was reported, not a finding that an offense took place.",
+	"entries": [
+		{
+			"classification": "TRAFFIC ACCIDENT",
+			"summary": "Usually a report of a vehicle crash; about half describe a collision between two vehicles, often in a parking lot or at an intersection. Officers typically took a report, helped the drivers exchange information, and sometimes issued a citation or arranged a tow.",
+			"typical": [
+				"a two-vehicle collision with no injuries reported",
+				"a parked car found damaged after the other driver had left",
+				"a single vehicle that slid off the road",
+				"a walk-in report of an earlier crash"
+			],
+			"note": "About one report in seven describes a hit and run, usually damage to a parked vehicle. Crashes where a driver was found to be impaired are often filed under DUI instead."
+		},
+		{
+			"classification": "PUBLIC SERVICE",
+			"summary": "Usually a routine service at the department's front desk rather than a call for help: about half of these reports are fingerprints taken for members of the public, and nearly one in five is a notary service. The rest are small acts of help, such as a ride for someone in need, a vehicle identification number (VIN) inspection, or a report made only for documentation.",
+			"typical": [
+				"fingerprints taken for a member of the public",
+				"a document notarized on request",
+				"a ride for a person in need",
+				"a report made only for documentation"
+			],
+			"note": "About three in four reports are fingerprinting, notary or VIN services."
+		},
+		{
+			"classification": "SUSPICIOUS",
+			"summary": "Usually a report from someone who saw or heard something that worried them: an unfamiliar person or vehicle, a concerning message or an open door at a closed business. Officers typically checked the area or spoke with the people involved, and many reports end with the incident simply documented.",
+			"typical": [
+				"a caller reported a person lingering around a closed business",
+				"a suspicious vehicle that officers could not locate",
+				"a resident wanted an unsettling encounter put on record",
+				"a suspicious person reported, gone when officers arrived"
+			],
+			"note": "A catch-all: it also holds some reports that started as possible thefts, threats, disputes or welfare concerns."
+		},
+		{
+			"classification": "SECURITY CHECK",
+			"summary": "Usually a welfare check on a person, not a check on a building: about four in five of these reports describe a welfare check, and most of the rest are also about someone's safety, such as a person who appeared unwell or a child who could not find a parent. Officers typically found the person and made sure they were safe.",
+			"typical": [
+				"a welfare check on a resident someone could not reach",
+				"a welfare check where the person was found safe",
+				"a check on a child who could not find a parent"
+			],
+			"note": "Despite the name, only a handful of reports involve security at a building or an event. MENTAL SUBJECT and HEALTH/SAFETY hold similar welfare checks."
+		},
+		{
+			"classification": "AGENCY ASSIST",
+			"summary": "Usually Rexburg officers helping another agency rather than handling their own case: most often the county sheriff's office, and also state police, ambulance and fire crews, probation officers and neighboring departments. Officers typically provided backup, a police dog team, a forensic exam of a phone or computer, a blood draw, or took a courtesy report and passed it on.",
+			"typical": [
+				"backup for a sheriff's deputy on a call",
+				"a police dog team asked to search a vehicle for another agency",
+				"a forensic exam of phone or computer data for another agency",
+				"help for another agency in locating someone"
+			],
+			"note": "About one report in six involves a police dog team. The few reports under ASSIST are the same kind of thing."
+		},
+		{
+			"classification": "THEFT",
+			"summary": "Usually a report that something was taken: shoplifting or theft from a business, items taken from a vehicle, a bicycle, a package or other belongings. Officers typically took the report and reviewed any camera footage; many reports end with the matter under investigation, and some with a citation or an arrest.",
+			"typical": [
+				"a store reported shoplifting",
+				"belongings taken from an unlocked vehicle",
+				"a bicycle taken from a rack",
+				"a theft reported with no leads"
+			],
+			"note": "Some shoplifting is filed under BURGLARY instead, and thefts of vehicles are under STOLEN VEHICLE."
+		},
+		{
+			"classification": "PROPERTY",
+			"summary": "Usually lost and found, not a property crime: most of these reports record an item someone lost, or one that was found and handed in. Officers typically logged the item and, where the owner could be identified, contacted them to return it.",
+			"typical": [
+				"a found wallet handed in and returned to its owner",
+				"a report of lost keys or a lost phone",
+				"a lost passport reported for the record",
+				"a found item taken for safekeeping until its owner is found"
+			],
+			"note": "The name suggests crime against property, but thefts and damage are filed under THEFT, DAMAGED PROPERTY and similar classifications."
+		},
+		{
+			"classification": "CIVIL PROBLEM",
+			"summary": "Usually a dispute that officers decided was not a police matter: disagreements between neighbors, over child custody, money, belongings or a rental. Officers typically listened, explained where to take the matter, and sometimes stood by to keep the peace while someone collected belongings.",
+			"typical": [
+				"a neighbor dispute reported to officers",
+				"a parent asked for help with a custody disagreement and was advised to speak to a lawyer",
+				"officers stood by while someone moved out of a residence",
+				"a reported theft that turned out to be a civil disagreement"
+			],
+			"note": "Many of these reports began as something else, such as a reported theft or harassment, and were classified as civil once officers looked into them."
+		},
+		{
+			"classification": "DEPARTMENT INFO",
+			"summary": "Usually a mixed record that the department kept for reference, with no single kind of incident: walk-in and phone reports someone wanted documented, tips, information passed on by another agency, and reports of accidents, thefts or damage. Officers typically took down the information, and often no further action followed.",
+			"typical": [
+				"a resident asked that a concern be put on record",
+				"information passed on by a state agency",
+				"a road sign that blew over and struck a parked vehicle",
+				"a drone seen flying over an area where drones are not allowed"
+			],
+			"note": "Its contents overlap with SUSPICIOUS and PUBLIC SERVICE. Entries that only said they duplicated another case are set aside and not counted here."
+		},
+		{
+			"classification": "FRAUD",
+			"summary": "Usually a report of a scam or of someone's money, card or identity being used without permission, often online, by phone or by email. Officers typically took the report, often as a walk-in, and documented it; many synopses say only that a fraud was reported.",
+			"typical": [
+				"an attempted scam by email",
+				"unauthorized use of a credit or debit card",
+				"a walk-in report of wire fraud",
+				"an attempted fraud at a convenience store"
+			],
+			"note": "Scams that involve a threat to release private images are usually filed under EXTORTION."
+		},
+		{
+			"classification": "MENTAL SUBJECT",
+			"summary": "Usually a call about a person in a mental health crisis, in which officers spoke with the person and, where needed, helped them reach care at a hospital or make a safety plan.",
+			"typical": []
+		},
+		{
+			"classification": "TRAFFIC PROBLEM",
+			"summary": "Usually a complaint about driving or a hazard on the road rather than a crash: a caller reported an erratic or aggressive driver, or reckless driving. Officers typically looked for the vehicle, often without finding it, and sometimes stopped and warned the driver.",
+			"typical": [
+				"a caller reported a vehicle drifting between lanes; officers could not locate it",
+				"a delayed report of an aggressive driver",
+				"a road-rage report, documented",
+				"a report of reckless driving in a parking lot"
+			],
+			"note": "Far fewer were filed in 2026 than in 2024."
+		},
+		{
+			"classification": "FAMILY DISTURBANCE",
+			"summary": "Usually an argument between partners or family members, reported by a neighbor, a third party or one of the people involved. Officers typically spoke with those involved, and many reports end with the scene calm and the people agreeing to separate for the night.",
+			"typical": [
+				"a reported disturbance at an apartment, found calm when officers arrived",
+				"a couple arguing agreed that one of them would stay elsewhere for the night",
+				"officers spoke with one of the people involved about available resources"
+			],
+			"note": "Overlaps with DOMESTIC PROBLEM. Disturbances where someone was reported to have been hurt are often filed under ASSAULT."
+		},
+		{
+			"classification": "ANIMAL PROBLEM",
+			"summary": "Usually a report about a dog: a bite, one running loose, barking, or an attack on another animal. Officers or Animal Control typically looked for the animal, spoke with the owner, took a statement, and in some cases issued a citation.",
+			"typical": [
+				"a dog bite reported to officers",
+				"a dog that attacked another dog",
+				"an animal complaint at an apartment complex",
+				"a walk-in report of being chased by dogs"
+			],
+			"note": "Fewer were filed in 2026 than in 2024."
+		},
+		{
+			"classification": "ASSAULT",
+			"summary": "Usually a report that someone was hit or hurt: fights, physical altercations between partners or family members, and reports of battery made some time afterwards. Officers typically spoke with those involved; some reports end with a citation or an arrest, others are documented or remain under investigation.",
+			"typical": [
+				"a fist fight reported in a park",
+				"a walk-in report of a battery that happened earlier",
+				"a physical altercation at a residence where one person was arrested",
+				"a report of a battery where the person did not want to pursue charges"
+			],
+			"note": "It also holds some reports of threats."
+		},
+		{
+			"classification": "PUBLIC PEACE",
+			"summary": "Usually a noise complaint or a disturbance: loud music or voices, an argument in a business, fireworks, or people bothering others in public. Officers typically asked people to keep the noise down, spoke with those involved, or found that everyone had left.",
+			"typical": [
+				"a noise complaint in a neighborhood",
+				"a verbal argument at a business",
+				"a search for people setting off fireworks, with no one found",
+				"a reported disturbance, gone when officers arrived"
+			],
+			"note": "Overlaps with FAMILY DISTURBANCE and with ORDINANCE VIOLATION, which also holds noise complaints."
+		},
+		{
+			"classification": "DAMAGED PROPERTY",
+			"summary": "Usually a report of vandalism or unexplained damage: to a parked vehicle, graffiti on a building, or damage at a business, apartment complex or school. Officers typically documented the damage and took a report.",
+			"typical": [
+				"a parked vehicle found scratched or dented",
+				"graffiti found on an apartment building",
+				"vandalism reported at a school",
+				"damage found on a vacant building, reported to its manager"
+			]
+		},
+		{
+			"classification": "MEDICAL",
+			"summary": "Usually officers assisting an ambulance crew on a medical emergency rather than handling a police matter. Officers typically arrived first or alongside paramedics, helped reach the patient or kept the scene safe, and stayed until medical staff took over.",
+			"typical": [
+				"officers reached a medical call and assisted until the ambulance arrived",
+				"a person found passed out in a parking lot, cared for by an ambulance crew",
+				"medical staff asked for help with a patient who was not cooperating"
+			],
+			"note": "Far fewer were filed in 2026 than in 2024."
+		},
+		{
+			"classification": "TRESPASSING",
+			"summary": "Usually a property owner or business asking that someone be told to leave and not return. Officers typically served a trespass notice, which bars the person from the property, or found that the person had already left; a smaller number of reports involve someone who returned after such a notice.",
+			"typical": [
+				"a business asked that a person be barred from the premises for a year",
+				"a property owner asked officers to trespass an individual",
+				"a reported trespasser at a church",
+				"a person who had been trespassed and refused to leave"
+			],
+			"note": "In these reports \"trespassed\" usually means a person was served a notice barring them from a property, not that they were charged."
+		},
+		{
+			"classification": "HARASSMENT",
+			"summary": "Usually a report of unwanted contact: repeated or threatening messages and calls, and sometimes behavior between neighbors, roommates or students. Officers typically took the report, often as a walk-in, and where the other person could be reached, warned them.",
+			"typical": [
+				"threatening messages reported and under investigation",
+				"a walk-in report of harassment, documented for information",
+				"a report of possible threats that officers found was not supported"
+			],
+			"note": "Many synopses say only that a harassment report was taken."
+		},
+		{
+			"classification": "CONTROLLED SUBSTANCE",
+			"summary": "Usually drugs or drug paraphernalia found by officers, often marijuana and often during a traffic stop, a search with a probation officer, or another call. Officers typically seized the items and the person was cited and released or arrested.",
+			"typical": [
+				"a traffic stop for expired registration that led to a drug arrest",
+				"a complaint about the smell of marijuana from an apartment, ending in a citation",
+				"drugs found while officers were on another call"
+			]
+		},
+		{
+			"classification": "JUVENILE PROBLEM",
+			"summary": "Usually a call about a child or teenager, such as a young person who ran away or would not come home, or a conflict at home or at school, which officers worked through with the young person and their family.",
+			"typical": []
+		},
+		{
+			"classification": "TRAFFIC (CRIMINAL VIOLATION)",
+			"summary": "Usually a traffic stop or crash that ended in a misdemeanor charge rather than an ordinary ticket: driving with a suspended license, repeat driving without insurance, or reckless or careless driving. Officers typically cited the driver and released them at the scene.",
+			"typical": [
+				"a driver arrested for driving with a suspended license",
+				"drivers cited for reckless driving after racing on city streets",
+				"a second offense of driving without insurance"
+			],
+			"note": "The same classification also appears, rarely, spelled without its closing bracket."
+		},
+		{
+			"classification": "ALARM",
+			"summary": "Usually a burglar alarm at a business that turned out to be a false alarm. Officers typically checked that the building was secure, found no sign of entry, and contacted the owner or a key holder; about one report in five is a fire alarm.",
+			"typical": [
+				"a business alarm set off by a door that was not properly closed",
+				"an alarm reported as false before officers arrived",
+				"a fire alarm at a school caused by a faulty panel"
+			],
+			"note": "Most of these reports are from 2024; few have been filed in 2026."
+		},
+		{
+			"classification": "WARRANT",
+			"summary": "Usually officers locating a person who had an outstanding arrest warrant and taking them to the county jail. The warrant often came from another county or a probation office, and some people were found during a traffic stop or an unrelated call.",
+			"typical": [
+				"a person with an active warrant located and taken into custody",
+				"officers helped a probation office take someone into custody",
+				"a misdemeanor warrant for failing to appear, served without incident"
+			]
+		},
+		{
+			"classification": "DUI",
+			"summary": "Usually a traffic stop, driving complaint or crash where officers investigated the driver for impairment. Officers typically ran sobriety tests, and most reports end with the driver arrested for driving under the influence.",
+			"typical": [
+				"a driver stopped for a traffic violation was arrested for DUI",
+				"a wrong-way driver stopped and arrested",
+				"a hit and run where the other driver was found to be intoxicated"
+			],
+			"note": "About one report in five began as a crash."
+		},
+		{
+			"classification": "ABANDONED",
+			"summary": "Usually a vehicle, boat or trailer left in one place for a long time, reported by a business, property manager or resident. Officers typically tried to reach the owner and placed a notice giving 48 hours to move it; some were later towed.",
+			"typical": [
+				"a vehicle left for weeks in a business parking lot",
+				"a vehicle tagged for 48-hour removal and towed when it stayed",
+				"the owner was reached and asked to move the vehicle"
+			],
+			"note": "Overlaps with ORDINANCE VIOLATION, PARKING VIOLATION and VEHICLE IMPOUND, which hold similar 48-hour notices and tows."
+		},
+		{
+			"classification": "MISSING PERSON",
+			"summary": "Usually a report that a child, teenager or vulnerable adult could not be found, which officers searched for and in many reports located and returned home.",
+			"typical": [],
+			"note": "In 2026 several reports of young children found alone were filed under MISCELLANEOUS instead."
+		},
+		{
+			"classification": "DOMESTIC PROBLEM",
+			"summary": "Usually either a dispute between partners or family members, or a report of possible abuse or neglect at home. Officers typically spoke with those involved and, where children were concerned, worked with child protection services; several reports end with the concern not confirmed.",
+			"typical": [
+				"an argument between partners who agreed to separate",
+				"a report of a past incident documented for the record",
+				"a report passed on by another agency, under investigation"
+			],
+			"note": "Overlaps with FAMILY DISTURBANCE."
+		},
+		{
+			"classification": "SEXUAL ASSAULT",
+			"summary": "Usually a report of a sexual assault, often made some time afterwards, which officers took and passed on for investigation.",
+			"typical": []
+		},
+		{
+			"classification": "SCHOOL OFFENSES",
+			"summary": "Usually a matter at a school handled by a school resource officer together with school staff, such as repeated absence, bullying between students or disruptive behavior.",
+			"typical": []
+		},
+		{
+			"classification": "",
+			"summary": "Usually a report published with only its date: no classification and no synopsis, so nothing can be said about what it covered.",
+			"typical": [],
+			"note": "Seen in 2026 reports so far."
+		},
+		{
+			"classification": "EXTORTION",
+			"summary": "Usually a report of blackmail or a scam with threats, often online: someone demanded money, sometimes threatening to release private images or messages. Officers typically took the report, advised the person, and documented it.",
+			"typical": [
+				"a report of blackmail, documented",
+				"a scam call that included threats",
+				"a blackmail report found to be a scam, with advice given"
+			],
+			"note": "Overlaps with FRAUD and HARASSMENT."
+		},
+		{
+			"classification": "OTHER SEX OFFENSE",
+			"summary": "Usually a report of a sexual offense not filed as sexual assault, including tips passed on by other agencies, which officers took and referred for investigation.",
+			"typical": []
+		},
+		{
+			"classification": "OBSTRUCT JUSTICE",
+			"summary": "Usually a report that someone broke a court order, most often a no-contact order or a civil protection order: about two in three reports concern such orders. Officers typically took the report, checked whether the order had been violated, and in some cases issued a citation or sought a warrant.",
+			"typical": [
+				"a walk-in report of a possible no-contact order violation",
+				"a reported violation that officers found had not broken the order",
+				"a probation violation reported to officers"
+			],
+			"note": "Despite the name, most reports are about court orders. Resisting or lying to officers is filed under OBSTRUCT POLICE."
+		},
+		{
+			"classification": "ORDINANCE VIOLATION",
+			"summary": "Usually a complaint under city rules: a vehicle or trailer left too long and tagged for 48-hour removal, a parking complaint, noise, or snow pushed into the road. Officers typically left a notice, spoke with the people involved, or passed the complaint to the city's parking or ordinance staff.",
+			"typical": [
+				"a boat trailer tagged for 48-hour removal",
+				"a parking complaint passed to the parking division",
+				"a noise complaint about loud music"
+			],
+			"note": "Overlaps with ABANDONED and PARKING VIOLATION for vehicles and with PUBLIC PEACE for noise."
+		},
+		{
+			"classification": "FIRE",
+			"summary": "Usually officers responding alongside the fire department to a small fire: a vehicle fire, a brush or trash fire, or a pan on a stove. Officers typically secured the scene or directed traffic, and sometimes put out a small fire themselves.",
+			"typical": [
+				"a vehicle fire on the highway",
+				"a small brush or trash fire",
+				"a pan on a stove that caught fire in a residence"
+			],
+			"note": "Fires thought to have been set on purpose are filed under ARSON."
+		},
+		{
+			"classification": "VEHICLE IMPOUND",
+			"summary": "Usually a vehicle towed because of unpaid parking tickets; about three in four reports say that. Most of the rest are vehicles towed as abandoned or left past the 48-hour limit.",
+			"typical": [
+				"a vehicle towed for unpaid parking citations",
+				"a vehicle towed after being left abandoned"
+			]
+		},
+		{
+			"classification": "HEALTH/SAFETY",
+			"summary": "Usually a welfare check on a person, much like the reports under SECURITY CHECK: officers were asked to see whether someone was all right, and typically found them safe. A few reports involve an overdose, a person in crisis or a lost child.",
+			"typical": [
+				"a welfare check on a resident, who was found in good health",
+				"a check on a person after a concern was raised, with no signs of harm"
+			],
+			"note": "Most of these reports are from 2026; few were filed in 2024. Overlaps with SECURITY CHECK and MENTAL SUBJECT."
+		},
+		{
+			"classification": "DEATH",
+			"summary": "Usually officers and detectives responding to a death, often with medical staff or after a welfare check, to record the circumstances.",
+			"typical": []
+		},
+		{
+			"classification": "LIQUOR LAW",
+			"summary": "Usually an alcohol violation found during a traffic stop or a call: about half of these reports are an open container of alcohol in a vehicle, and many of the rest are people under 21 with alcohol. Officers typically issued a citation.",
+			"typical": [
+				"a traffic stop where an open container of alcohol was found",
+				"a report of underage drinking at an apartment complex, ending in citations"
+			],
+			"note": "Overlaps with DUI: several reports began as an investigation of possible impaired driving."
+		},
+		{
+			"classification": "BURGLARY",
+			"summary": "Usually a report of a break-in or of theft from a business: break-ins at storage units, construction sites, vacant buildings and homes, and, in more than a third of these reports, shoplifting or theft from a store, which can be charged as burglary. Officers typically took a report and investigated; some end with an arrest.",
+			"typical": [
+				"storage units found broken into",
+				"a tool trailer at a construction site broken into",
+				"shoplifting at a store, charged as burglary",
+				"a possible break-in at a vacant house"
+			],
+			"note": "Overlaps with THEFT. Fewer were filed in 2026 than in 2024."
+		},
+		{
+			"classification": "PARKING VIOLATION",
+			"summary": "Usually a complaint about where a vehicle was parked: in a disabled space without a permit, blocking a street or entrance, or left too long. Officers typically contacted the owner, issued a citation or notice, or passed the complaint to the city's parking staff.",
+			"typical": [
+				"a vehicle parked in a disabled space without a placard",
+				"a parking complaint passed to the overnight parking officer",
+				"a vehicle given a 48-hour tow notice"
+			],
+			"note": "Overlaps with ORDINANCE VIOLATION, ABANDONED and VEHICLE IMPOUND."
+		},
+		{
+			"classification": "STOLEN VEHICLE",
+			"summary": "Usually a report that a car, motorcycle or trailer was taken. Officers typically took the report and entered the vehicle in the national stolen-vehicle database; a few reports describe a stolen vehicle being found.",
+			"typical": [
+				"a motorcycle taken from an apartment parking lot",
+				"a vehicle taken from a dealership",
+				"a trailer reported stolen"
+			]
+		},
+		{
+			"classification": "SEX OFFENSE",
+			"summary": "Usually a brief report of a sexual offense, often made some time afterwards, which officers took and documented or passed on for investigation.",
+			"typical": []
+		},
+		{
+			"classification": "MISCELLANEOUS",
+			"summary": "Usually a young child found alone in a public place and returned to a parent, which is what more than half of these reports describe; the rest are assorted one-off matters.",
+			"typical": [],
+			"note": "A 2026 classification so far. Overlaps with MISSING PERSON."
+		},
+		{
+			"classification": "OBSTRUCT POLICE",
+			"summary": "Usually a call about something else (a disturbance, an unwanted person, a theft) during which someone resisted officers, fled or gave false information. Many reports end with an arrest or a citation.",
+			"typical": [
+				"a person arrested for resisting officers after a theft investigation",
+				"a person who fled from officers after a crash"
+			],
+			"note": "Violations of court orders are filed under OBSTRUCT JUSTICE."
+		},
+		{
+			"classification": "WEAPONS OFFENSE",
+			"summary": "Usually a report that a firearm was fired by accident: more than half of these reports describe an accidental or negligent discharge, most with no one hurt. The others involve shots heard or a firearm being displayed.",
+			"typical": ["a firearm discharged by accident, with no injuries", "a report of shots fired"]
+		},
+		{
+			"classification": "ASSIST",
+			"summary": "Usually the same as AGENCY ASSIST: officers helping an ambulance crew, the fire department or another police agency, or taking a courtesy report for another jurisdiction.",
+			"typical": [
+				"officers assisted an ambulance crew",
+				"officers responded with the fire department to a gas leak",
+				"a courtesy report taken for another jurisdiction"
+			],
+			"note": "Most are from 2024."
+		},
+		{
+			"classification": "LITTERING/DUMPING",
+			"summary": "Usually a report of someone leaving trash in a dumpster or on property that was not theirs. Where officers identified the person, they typically had them remove the items.",
+			"typical": [
+				"household items left in a dumpster; the person agreed to remove them",
+				"littering reported at a park"
+			]
+		},
+		{
+			"classification": "PROPERTY CRIMES",
+			"summary": "Usually a report of property damage or vandalism, much like those under DAMAGED PROPERTY.",
+			"typical": ["damage reported at a private residence", "a vehicle reported vandalized"]
+		},
+		{
+			"classification": "PUBLIC INTOX",
+			"summary": "Usually a call about an intoxicated person at a business or in a public place. Officers typically made sure the person was safe, which in different reports meant walking them home, a hold, or arranging care.",
+			"typical": [
+				"an intoxicated person at a store contacted by officers",
+				"an intoxicated pedestrian walked home"
+			],
+			"note": "Overlaps with DRUNKENNESS."
+		},
+		{
+			"classification": "STOLEN PROPERTY",
+			"summary": "Usually a small theft report much like those under THEFT: a license plate, clothing from a laundry room, or a parking boot.",
+			"typical": [
+				"a license plate reported possibly stolen",
+				"clothing taken from an apartment laundry room"
+			]
+		},
+		{
+			"classification": "ARSON",
+			"summary": "Usually a small fire that appeared to have been set on purpose, attended with the fire department. Most of the reports mention a person being detained or arrested.",
+			"typical": ["a dumpster fire started deliberately", "a small fire in an abandoned building"],
+			"note": "Other fires are filed under FIRE."
+		},
+		{
+			"classification": "FORGERY",
+			"summary": "Usually a report of counterfeit money passed at a business or bank, which officers documented.",
+			"typical": ["counterfeit bills handed in by a credit union"]
+		},
+		{
+			"classification": "PORNOGRAPHY",
+			"summary": "Usually a report about explicit images involving young people, which officers looked into and referred on.",
+			"typical": []
+		},
+		{
+			"classification": "DEPARTMENT ACTIVITY",
+			"summary": "Usually an assorted entry with no common theme, such as a vandalism complaint, a courtesy ride, or an officer speaking to a student newspaper.",
+			"typical": ["an officer spoke to a student newspaper about safe driving"]
+		},
+		{
+			"classification": "DRUNKENNESS",
+			"summary": "Usually a call about an intoxicated person in public, who was taken into custody or cited.",
+			"typical": [],
+			"note": "Overlaps with PUBLIC INTOX."
+		},
+		{
+			"classification": "EMBEZZLEMENT",
+			"summary": "Usually a report of theft or mishandled money within a business.",
+			"typical": []
+		},
+		{
+			"classification": "PUBLIC ORDER CRIMES",
+			"summary": "Usually a dispute between people who know each other, such as harassment between students, a dispute between neighbors, or an argument between spouses.",
+			"typical": [],
+			"note": "Overlaps with PUBLIC PEACE and FAMILY DISTURBANCE."
+		},
+		{
+			"classification": "TRAFFIC (CRIMINAL VIOLATION",
+			"summary": "Usually a driver reported for passing a school bus with its stop arm out.",
+			"typical": ["a driver cited for passing a stopped school bus"],
+			"note": "TRAFFIC (CRIMINAL VIOLATION) spelled without its closing bracket, seen in 2026 reports."
+		},
+		{
+			"classification": "ANIMAL CRUELTY",
+			"summary": "Too few reports to describe.",
+			"typical": [],
+			"note": "Most animal reports are filed under ANIMAL PROBLEM."
+		},
+		{
+			"classification": "FOLLOWUP INVESTIGATION",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "HAZARDOUS SITUATION",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "PRIVACY VIOLATION",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "PROCESS SERVICE",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "VEHICLE REPOSSESSION",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "BOMB THREAT/EXPLOSION",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "HOMICIDE",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "MORALS/DECENCY CRIMES",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "PROSTITUTION",
+			"summary": "Too few reports to describe.",
+			"typical": []
+		},
+		{
+			"classification": "THREATS",
+			"summary": "Too few reports to describe.",
+			"typical": [],
+			"note": "Other reports of threats are filed under ASSAULT, HARASSMENT and SUSPICIOUS."
+		}
+	]
+}

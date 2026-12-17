@@ -1,0 +1,182 @@
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+* {
+	margin: 0;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+	overflow-x: clip;
+}
+
+body {
+	min-height: 100vh;
+	background: var(--color-page);
+	color: var(--color-ink);
+	font-family: var(--font-text);
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
+	font-optical-sizing: auto;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+	overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-family: var(--font-display);
+	font-weight: 800;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-transform: uppercase;
+	text-wrap: balance;
+}
+
+h1 {
+	font-size: var(--text-title);
+}
+
+h2 {
+	font-size: var(--text-section);
+}
+
+h3 {
+	font-size: var(--text-lead);
+	font-weight: 700;
+	line-height: var(--leading-heading);
+}
+
+p {
+	text-wrap: pretty;
+}
+
+strong {
+	font-weight: 600;
+}
+
+code,
+kbd,
+samp {
+	font-family: var(--font-mono);
+	font-size: 0.9em;
+}
+
+a {
+	color: inherit;
+	text-decoration-line: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: var(--underline-offset);
+}
+
+a:hover {
+	text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: var(--focus-width);
+}
+
+::selection {
+	background: var(--color-ink);
+	color: var(--color-page);
+}
+
+img,
+svg {
+	display: block;
+	max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+	font: inherit;
+	color: inherit;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+/* The halftone texture, drawn in code: a dot grid in the current text colour, for group fields. */
+.halftone {
+	background-image: radial-gradient(
+		circle at center,
+		color-mix(in srgb, currentColor 22%, transparent) 0.09rem,
+		transparent 0.1rem
+	);
+	background-size: 0.375rem 0.375rem;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+}
+
+/* Reduced motion: nothing draws, counts or wipes; a page change is a short cross-fade at most. */
+/* biome-ignore-start lint/complexity/noImportantStyles: a reader's request for less motion beats every component's own timing. */
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 1ms !important;
+		animation-delay: 0ms !important;
+		transition-duration: 1ms !important;
+		transition-delay: 0ms !important;
+	}
+}
+/* biome-ignore-end lint/complexity/noImportantStyles: as above. */
+
+/* What a visitor without JavaScript sees in place of the site. */
+.noscript {
+	display: grid;
+	gap: var(--space-4);
+	max-width: var(--measure);
+	padding: var(--space-8) var(--margin);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	line-height: var(--leading-mono);
+}
+
+.noscript-name {
+	padding-top: var(--space-4);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+	font-family: var(--font-display);
+	font-size: var(--text-display);
+	font-weight: 900;
+	line-height: var(--leading-display);
+	text-transform: uppercase;
+}
+
+/* A printed page keeps the words and tables: no navigation, controls or canvases. */
+@media print {
+	[data-site-header],
+	a[href="#main"],
+	button,
+	canvas {
+		display: none;
+	}
+
+	body {
+		background: var(--color-page);
+	}
+}

@@ -1,0 +1,242 @@
+.meta {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	color: var(--color-ink-secondary);
+}
+
+.prose {
+	max-width: var(--measure);
+}
+
+.stack {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.face {
+	font-size: var(--text-section);
+	line-height: var(--leading-heading);
+}
+
+.sample,
+.sampleDisplay {
+	line-height: var(--leading-heading);
+	overflow-wrap: anywhere;
+}
+
+/* The mega sample is allowed to run off the edge. */
+.sampleDisplay {
+	font-weight: 900;
+	line-height: var(--leading-display);
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+/* Each half carries its own data-theme, so the tokens resolve to that theme inside it. */
+.pair {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--grid-gap);
+}
+
+@media (min-width: 64rem) {
+	.pair {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.panel {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	padding: var(--space-5);
+	background: var(--color-page);
+	color: var(--color-ink);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+}
+
+.swatches,
+.fields,
+.spaces {
+	padding: 0;
+	list-style: none;
+}
+
+.swatches {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+	gap: var(--space-4);
+}
+
+.swatches li {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+}
+
+.swatch {
+	height: var(--space-8);
+	margin-bottom: var(--space-1);
+	border: var(--rule-fine) solid var(--color-ink-secondary);
+	border-radius: var(--radius);
+}
+
+.fields {
+	display: flex;
+	flex-direction: column;
+}
+
+.field {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: var(--space-1) var(--space-3);
+	padding: var(--space-3) var(--space-4);
+	background: var(--field);
+	color: var(--on-field);
+}
+
+.fieldName {
+	font-family: var(--font-display);
+	font-size: var(--text-lead);
+	font-weight: 800;
+	line-height: var(--leading-heading);
+	text-transform: uppercase;
+}
+
+/* The mark colour on a scrap of paper, as it sits beside text; in the dark theme it differs from the field. */
+.fieldMark {
+	grid-row: span 2;
+	display: grid;
+	place-items: center;
+	width: var(--space-7);
+	height: var(--space-7);
+	background: var(--color-page);
+	border-radius: var(--radius);
+}
+
+.fieldMark span {
+	width: var(--space-4);
+	height: var(--space-4);
+	border-radius: var(--radius);
+}
+
+.fieldCode {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+}
+
+.bandStack {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.bandKicker {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.bandFigure {
+	font-family: var(--font-display);
+	font-size: var(--text-display);
+	font-weight: 900;
+	line-height: var(--leading-display);
+}
+
+.bandText {
+	max-width: var(--measure);
+	font-size: var(--text-lead);
+}
+
+.rules {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.ruleRow {
+	display: grid;
+	grid-template-columns: var(--space-8) 1fr;
+	align-items: center;
+	gap: var(--space-4);
+}
+
+.spaces {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.spaces li {
+	display: grid;
+	grid-template-columns: 7rem auto 1fr;
+	align-items: center;
+	gap: var(--space-4);
+}
+
+.step {
+	height: var(--space-4);
+	background: var(--color-ink);
+}
+
+.column {
+	display: block;
+	padding: var(--space-2) var(--space-1);
+	border-top: var(--rule-section) solid var(--color-ink);
+	background: var(--color-surface);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	text-align: center;
+}
+
+.figures {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: var(--space-6) var(--space-8);
+	overflow: hidden;
+}
+
+.entryClass {
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+}
+
+/* The group's name may wrap on a phone; the mark stays beside its first line. */
+.keyed {
+	display: flex;
+	align-items: baseline;
+	gap: var(--space-2);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	color: var(--color-ink-secondary);
+}
+
+.mark {
+	flex: none;
+	width: var(--mark-small);
+	height: var(--mark-small);
+	border-radius: var(--radius);
+}
+
+.row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: var(--space-3);
+}
+
+.skipDemo {
+	position: relative;
+	overflow: hidden;
+	padding: var(--space-7) var(--space-4) var(--space-4);
+	border-top: var(--rule-section) solid var(--color-rule);
+}

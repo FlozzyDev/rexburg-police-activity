@@ -1,0 +1,122 @@
+.raise {
+	position: relative;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: var(--space-3);
+	min-height: 0;
+}
+
+.area {
+	position: relative;
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	min-height: 0;
+}
+
+.flat {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	min-height: 0;
+	transition: opacity var(--duration-out) var(--ease-exit);
+}
+
+.flat[data-hidden] {
+	opacity: 0;
+}
+
+/* The raised view lies over the flat one at the same pixels and fades in as the flat one fades out. */
+.layer {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity var(--duration-out) var(--ease-enter);
+}
+
+.layer[data-shown] {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.hover {
+	position: absolute;
+	z-index: 1;
+	transform: translate(var(--space-3), calc(-100% - var(--space-2)));
+	padding: var(--space-1) var(--space-2);
+	background: var(--color-surface);
+	border-top: var(--rule-section) solid var(--color-ink);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	white-space: nowrap;
+	pointer-events: none;
+}
+
+.said {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+}
+
+.probe {
+	position: absolute;
+	visibility: hidden;
+	pointer-events: none;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+}
+
+.controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-2) var(--space-3);
+}
+
+.controls[data-hidden] {
+	visibility: hidden;
+}
+
+.control {
+	display: inline-flex;
+	align-items: center;
+	padding: var(--space-2) var(--space-3);
+	border: var(--rule-fine) solid var(--color-ink);
+	border-radius: var(--radius);
+	background: transparent;
+	color: var(--color-ink);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.control[aria-pressed="true"] {
+	background: var(--color-ink);
+	color: var(--color-page);
+}
+
+.control[aria-disabled] {
+	cursor: progress;
+}
+
+.control:focus-visible {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: var(--focus-width);
+}
+
+.caption {
+	flex-basis: 100%;
+	max-width: var(--measure);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	color: var(--color-ink-secondary);
+}

@@ -1,0 +1,29 @@
+.ledger {
+	display: flex;
+	flex-direction: column;
+	border-top: var(--rule-section) solid var(--color-rule);
+}
+
+.ledger > * {
+	padding-block: var(--space-3);
+	border-bottom: var(--rule-fine) solid var(--color-rule);
+}
+
+.ledger p {
+	max-width: var(--measure);
+}
+
+.prose {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+	max-width: var(--measure);
+}
+
+.cite {
+	padding-left: var(--space-4);
+	border-left: var(--rule-heavy) solid var(--color-ink);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	line-height: var(--leading-mono);
+}

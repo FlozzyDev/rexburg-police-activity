@@ -1,0 +1,182 @@
+.filters {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	font-family: var(--font-mono);
+}
+
+.filters fieldset {
+	min-width: 0;
+	padding: 0;
+	border: 0;
+}
+
+.legend {
+	margin-bottom: var(--space-2);
+	padding: 0;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	line-height: var(--leading-heading);
+	text-transform: uppercase;
+}
+
+.row {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.dates {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.dates .row {
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.dates .row > * {
+	flex: 1 1 var(--control-min);
+}
+
+.chips {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-2);
+}
+
+.clear {
+	display: flex;
+	align-items: flex-end;
+}
+
+@media (min-width: 48rem) {
+	.filters {
+		flex-direction: row;
+		flex-wrap: wrap;
+		column-gap: var(--space-6);
+	}
+
+	.row {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: flex-start;
+	}
+
+	.dates .row > * {
+		flex: none;
+	}
+
+	.groups {
+		flex: 1 1 var(--control-max);
+	}
+}
+
+.presets {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+}
+
+.chipText {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-1);
+	padding-block: var(--space-1);
+}
+
+/* The real dates under a span's name, in the chip's own colour at reading case. */
+.chipDates {
+	font-size: var(--text-small);
+	letter-spacing: 0;
+	text-transform: none;
+	opacity: 0.8;
+}
+
+.month {
+	min-width: calc(var(--space-7) + var(--space-2));
+	justify-content: center;
+}
+
+.month:disabled {
+	border-style: dashed;
+	border-color: var(--color-ink-secondary);
+	color: var(--color-ink-secondary);
+	cursor: not-allowed;
+}
+
+.month:disabled:hover {
+	background: transparent;
+}
+
+.compare {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: var(--space-3);
+	min-width: 0;
+	margin: 0;
+	padding: var(--space-5) 0 0;
+	border: 0;
+	border-top: var(--rule-fine) solid var(--color-rule);
+}
+
+.hint {
+	max-width: var(--measure);
+	color: var(--color-ink-secondary);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+}
+
+.hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+/* The periods are one row on a phone, scrolling sideways; from a tablet up the row wraps, so no
+   chip is ever cut by the edge (at 1280 px they fit one line). */
+.presetRow {
+	flex-wrap: nowrap;
+	align-items: stretch;
+	overflow-x: auto;
+	padding-bottom: var(--space-1);
+	scrollbar-width: thin;
+}
+
+@media (min-width: 40rem) {
+	.presetRow {
+		flex-wrap: wrap;
+		overflow-x: visible;
+	}
+}
+
+.presetRow .preset {
+	flex: none;
+	min-height: calc(var(--chip-height) + var(--space-5));
+	padding-inline: var(--space-2);
+	font-size: var(--text-small);
+}
+
+/* A year is the period most asked for: it is set larger than the spans counted back. */
+.presetRow .year {
+	padding-inline: var(--space-4);
+	font-family: var(--font-display);
+	font-size: var(--text-section);
+	font-weight: 800;
+	letter-spacing: 0;
+}

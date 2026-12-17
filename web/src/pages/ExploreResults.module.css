@@ -1,0 +1,115 @@
+.answer {
+	display: grid;
+	gap: var(--space-7);
+}
+
+@media (min-width: 64rem) {
+	.withSeal {
+		grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+		align-items: start;
+	}
+}
+
+.figure {
+	display: grid;
+	gap: var(--space-4);
+	align-items: end;
+	justify-items: start;
+}
+
+@media (min-width: 48rem) {
+	.figure {
+		grid-template-columns: auto minmax(0, var(--measure));
+		column-gap: var(--space-7);
+	}
+
+	.figure > :first-child {
+		grid-row: span 2;
+	}
+}
+
+.sentence {
+	font-family: var(--font-text);
+	font-size: var(--text-lead);
+	line-height: var(--leading-body);
+}
+
+.kicker {
+	margin-bottom: var(--space-3);
+	padding-top: var(--space-2);
+	border-top: var(--rule-section) solid var(--color-rule);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.seal {
+	min-width: 0;
+}
+
+.ledger {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.layouts {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-2);
+}
+
+.charts {
+	display: grid;
+	gap: var(--space-7);
+}
+
+@media (min-width: 64rem) {
+	.charts {
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+		gap: var(--space-6);
+	}
+
+	.wide {
+		grid-column: 1 / -1;
+	}
+}
+
+.downloads {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	color: var(--color-ink-secondary);
+}
+
+/* The file is made when it is asked for, so this is a button; it reads as a link in the sentence. */
+.textButton {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--color-ink);
+	font: inherit;
+	text-decoration-line: underline;
+	text-decoration-thickness: var(--rule-fine);
+	text-underline-offset: var(--underline-offset);
+	cursor: pointer;
+}
+
+.textButton:hover {
+	text-decoration-thickness: var(--rule-section);
+}
+
+.hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}

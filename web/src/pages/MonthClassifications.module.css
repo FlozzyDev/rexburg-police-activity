@@ -1,0 +1,78 @@
+.list {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: 0 var(--grid-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 64rem) {
+	.list {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* A small seal hung beside the words, drawn to the same scale as in the Field guide. */
+.item {
+	display: grid;
+	grid-template-columns: var(--space-9) minmax(0, 1fr);
+	gap: var(--space-4);
+	align-items: start;
+	padding-block: var(--space-4);
+	border-top: var(--rule-fine) solid var(--color-rule);
+}
+
+.seal {
+	width: var(--space-9);
+}
+
+.text {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	min-width: 0;
+}
+
+.name {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-1) var(--space-3);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	overflow-wrap: anywhere;
+}
+
+.count {
+	font-variant-numeric: tabular-nums;
+}
+
+.summary {
+	max-width: var(--measure);
+	color: var(--color-ink-secondary);
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.name a {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--control-height);
+	}
+}
+
+/* On a narrow phone the seal takes less of the row, so the summary keeps a reading width. */
+@media (max-width: 30rem) {
+	.item {
+		grid-template-columns: var(--space-8) minmax(0, 1fr);
+		gap: var(--space-3);
+	}
+
+	.seal {
+		width: var(--space-8);
+	}
+}

@@ -1,0 +1,107 @@
+.reserve {
+	min-height: calc(var(--space-10) * 4);
+}
+
+.panels {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--grid-gap);
+	margin-top: var(--space-5);
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 48rem) {
+	.panels {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.panel {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	padding: var(--space-5);
+	background: var(--panel);
+	color: var(--panel-ink);
+}
+
+.name {
+	font-family: var(--font-display);
+	font-size: var(--text-section);
+	font-weight: 800;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-transform: uppercase;
+}
+
+.figures {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	font-variant-numeric: tabular-nums;
+}
+
+.description {
+	font-size: var(--text-mono);
+	line-height: var(--leading-body);
+}
+
+.chips {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--space-2);
+	margin-top: var(--space-2);
+	padding: 0;
+	list-style: none;
+}
+
+.chip {
+	display: inline-flex;
+	align-items: baseline;
+	gap: var(--space-2);
+	padding: var(--space-1) var(--space-2);
+	border: var(--rule-fine) solid currentColor;
+	border-radius: var(--radius);
+	color: inherit;
+	font-family: var(--font-mono);
+	line-height: var(--leading-heading);
+	letter-spacing: var(--tracking-mono);
+	text-decoration: none;
+	transition: background-color var(--duration-hover) var(--ease-enter);
+}
+
+.chip:hover {
+	background: var(--color-page);
+}
+
+.small {
+	font-size: var(--text-small);
+}
+
+.medium {
+	font-size: var(--text-mono);
+}
+
+.large {
+	border-width: var(--rule-section);
+	font-size: var(--text-body);
+	font-weight: 500;
+}
+
+.count {
+	font-size: var(--text-small);
+	font-weight: 400;
+	font-variant-numeric: tabular-nums;
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.chip {
+		align-items: center;
+		min-height: var(--control-height);
+		min-width: var(--control-height);
+	}
+}

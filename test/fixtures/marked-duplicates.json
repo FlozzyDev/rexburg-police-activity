@@ -1,0 +1,191 @@
+{
+	"setAside": [
+		{
+			"date": "2026-02-21",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This report is a duplicate and needs to be deleted. The original case is 202600626 153"
+		},
+		{
+			"date": "2026-02-27",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate of case #202600692 and can be deleted"
+		},
+		{
+			"date": "2026-02-28",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "THIS CASE IS A DUPLICATE AND CAN BE DELETED. THE ORIGINAL CASE IS #202600702 153"
+		},
+		{
+			"date": "2026-04-02",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate of 202601118"
+		},
+		{
+			"date": "2026-05-14",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Duplicate event of #202601601"
+		},
+		{
+			"date": "2026-05-14",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate event and can be deleted."
+		},
+		{
+			"date": "2026-05-19",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Accidental duplicate of case 202601655."
+		},
+		{
+			"date": "2026-05-22",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This was not my case, please delete. 186."
+		},
+		{
+			"date": "2026-05-24",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This case is a duplicate. Original Case Number is 202601722 This case can be deleted"
+		},
+		{
+			"date": "2026-05-27",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate. Real case number is 202601761"
+		},
+		{
+			"date": "2026-05-28",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate of a report where a car was backed into a FedEx truck. The report is done. This can be deleted."
+		},
+		{
+			"date": "2026-05-30",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This a duplicate report to 202601814. This report can be deleted."
+		},
+		{
+			"date": "2026-05-30",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate case to 202601814 and can be deleted."
+		},
+		{
+			"date": "2026-06-25",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This case is a duplicate and can be closed out. The original case is 202602131 153"
+		},
+		{
+			"date": "2026-07-26",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate event for #202602502, stolen vehicle, and can be deleted."
+		},
+		{
+			"date": "2026-07-27",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Duplicate refer to case # 202602513"
+		},
+		{
+			"date": "2026-07-30",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "PLEASE DELETE, DUPLICATE FROM CASE # 202602543 AND 202602544."
+		},
+		{
+			"date": "2026-07-30",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "PLEASE DELETE, DUPLICATE FROM CASE # 202602543."
+		},
+		{
+			"date": "2026-07-30",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate of 202602554 and can be deleted."
+		},
+		{
+			"date": "2026-08-18",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Although I initially asked for a case number, the RO of the vehicle came and moved it before a tow company was even dispatched. This can be deleted."
+		},
+		{
+			"date": "2026-09-30",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Delete - did not need report. Report is in PackTrack."
+		},
+		{
+			"date": "2026-10-20",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "duplicate case #202603490"
+		},
+		{
+			"date": "2026-11-05",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate. See 2026003698 for the actual report."
+		},
+		{
+			"date": "2026-11-10",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "DUPLICATE. PLEASE DELETE. PLEASE SEE CASE # 202603751."
+		},
+		{
+			"date": "2026-11-14",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "DUPLICATE. PLEASE DELETE. REF # 202603801."
+		},
+		{
+			"date": "2026-11-15",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This report is a duplicate to Case #202603807 and can be deleted. 153"
+		},
+		{
+			"date": "2026-11-17",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate event, see event number 202603776"
+		},
+		{
+			"date": "2026-11-19",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "DUPLICATE, PLEASE DELETE, REF CASE # 202603860."
+		},
+		{
+			"date": "2026-11-19",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicated event for a search warrant for event case number 202600797"
+		},
+		{
+			"date": "2026-12-11",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate of case # 202604130 and can be deleted."
+		},
+		{
+			"date": "2026-12-11",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "This is a duplicate of case #202604130 and can be deleted."
+		},
+		{
+			"date": "2026-12-13",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Duplicate of event number 202604150"
+		}
+	],
+	"kept": [
+		{
+			"date": "2024-10-02",
+			"classification": "SUSPICIOUS",
+			"synopsis": "This is an incident where it was reported that an adult male was trying to get nude photos from underage females. The reporting party did not want to give any victim information and said that the victims deleted all messages. I spoke to the reporting party and took the report."
+		},
+		{
+			"date": "2026-03-06",
+			"classification": "OTHER SEX OFFENSE",
+			"synopsis": "Police were contacted by Madison Jr. High School Administration and advised of a student that had nude photographs of her being shared by other students. Police investigated the matter and were able to get the photographs deleted. Police are requesting a juvenile petition for the student who shared the photograph to the masses."
+		},
+		{
+			"date": "2024-01-25",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Police K9s completed a school search. No narcotics were located."
+		},
+		{
+			"date": "2024-02-16",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Police answered a citizen's questions about parking on city streets."
+		},
+		{
+			"date": "2024-02-26",
+			"classification": "DEPARTMENT INFO",
+			"synopsis": "Deputies took a report of damage to a city vehicle."
+		}
+	]
+}

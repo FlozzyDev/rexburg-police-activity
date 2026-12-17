@@ -1,0 +1,17 @@
+.page {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-8);
+}
+
+.head {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.lead {
+	max-width: var(--measure);
+	font-size: var(--text-lead);
+	line-height: var(--leading-body);
+}

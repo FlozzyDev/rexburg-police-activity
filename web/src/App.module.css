@@ -1,0 +1,4 @@
+/* The room a page takes while its chunk loads, so the footer does not jump up and back. */
+.loading {
+	min-height: 100svh;
+}

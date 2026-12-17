@@ -1,0 +1,45 @@
+/* The raised view's canvas and the labels over it; loaded with the view. */
+.canvas {
+	position: absolute;
+	inset: 0;
+	cursor: grab;
+	touch-action: pan-y;
+}
+
+.canvas:active {
+	cursor: grabbing;
+}
+
+.canvas:focus-visible {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: calc(-1 * var(--focus-width));
+}
+
+.labels {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	pointer-events: none;
+}
+
+.labels span {
+	position: absolute;
+	top: 0;
+	left: 0;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	white-space: nowrap;
+	color: var(--color-ink-secondary);
+}
+
+.labels span[data-kind="year"],
+.labels span[data-kind="absent"] {
+	color: var(--color-ink);
+}
+
+.labels span[data-kind="absent"] {
+	padding-inline: var(--space-1);
+	background: var(--color-page);
+}

@@ -1,0 +1,23 @@
+.column {
+	outline: none;
+	transition: opacity var(--duration-hover) var(--ease-enter);
+}
+
+.bar {
+	fill: var(--color-ink);
+	transform-box: fill-box;
+	transform-origin: bottom;
+	transition:
+		y var(--duration-filter) var(--ease-enter),
+		height var(--duration-filter) var(--ease-enter);
+}
+
+.dimmed .column:not(.active) {
+	opacity: var(--dim);
+}
+
+/* Keyboard focus outlines the column's whole band, which is also its hover target. */
+.column:focus-visible .band {
+	stroke: var(--color-ink);
+	stroke-width: var(--focus-width);
+}

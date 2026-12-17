@@ -1,0 +1,32 @@
+.toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-2);
+	min-height: var(--control-height);
+	padding: var(--space-1) 0;
+	border: 0;
+	background: none;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-heading);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+	cursor: pointer;
+}
+
+.toggle:hover {
+	color: var(--color-ink);
+}
+
+/* The box fills when the dark theme is on. */
+.box {
+	width: var(--space-4);
+	height: var(--space-4);
+	border: var(--rule-section) solid currentColor;
+	border-radius: var(--radius);
+}
+
+.toggle[aria-pressed="true"] .box {
+	background: currentColor;
+}

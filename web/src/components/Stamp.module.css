@@ -1,0 +1,14 @@
+.stamp {
+	display: inline-block;
+	padding: var(--space-1) var(--space-2);
+	border: var(--rule-section) solid currentColor;
+	border-radius: var(--radius);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	line-height: var(--leading-heading);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	white-space: nowrap;
+	font-variant-numeric: tabular-nums;
+}

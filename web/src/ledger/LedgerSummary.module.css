@@ -1,0 +1,16 @@
+.summary {
+	max-width: var(--measure);
+}
+
+.sentence {
+	font-family: var(--font-text);
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
+}
+
+.views {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-3);
+	margin-top: var(--space-3);
+}

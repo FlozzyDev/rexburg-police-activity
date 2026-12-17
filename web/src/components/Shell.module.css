@@ -1,0 +1,168 @@
+.header {
+	border-bottom: var(--rule-heavy) solid var(--color-ink);
+}
+
+.bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	column-gap: var(--space-6);
+	row-gap: var(--space-3);
+	padding: var(--space-4) var(--margin);
+}
+
+.name {
+	display: flex;
+	flex-wrap: wrap;
+	column-gap: 0.25em;
+	font-family: var(--font-display);
+	font-size: var(--text-lead);
+	font-weight: 900;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-transform: uppercase;
+	text-decoration: none;
+}
+
+/* Below a laptop the name gives way before the theme control does: it wraps onto two lines
+   rather than pushing the control onto a row of its own. */
+@media (max-width: 63.9375rem) {
+	.name {
+		flex: 1 1 0;
+		min-width: 0;
+	}
+}
+
+/* On a phone: one row, running to the window's right edge and scrolling sideways, so a link cut
+   off by the edge says there is more. */
+.nav {
+	order: 3;
+	flex-basis: calc(100% + var(--margin));
+	min-width: 0;
+	margin-inline-end: calc(-1 * var(--margin));
+}
+
+.nav ul {
+	display: flex;
+	column-gap: var(--space-5);
+	/* Room for a focused link's outline inside the scrolling row, taken back from the layout. */
+	margin: calc(-1 * var(--space-2)) 0 0 calc(-1 * var(--space-2));
+	padding: var(--space-2) var(--margin) var(--space-2) var(--space-2);
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scrollbar-width: none;
+	list-style: none;
+}
+
+.nav li {
+	flex: none;
+}
+
+.nav a {
+	display: inline-block;
+	padding-block: var(--space-1);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	line-height: var(--leading-heading);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+	text-decoration: none;
+	border-bottom: var(--rule-section) solid transparent;
+	transition: color var(--duration-hover) var(--ease-enter);
+}
+
+.nav a:hover {
+	color: var(--color-ink);
+}
+
+.nav a[aria-current="page"] {
+	color: var(--color-ink);
+	border-bottom-color: var(--color-ink);
+}
+
+/* The links join the name's row only when the whole row fits them (a laptop and up); a tablet keeps
+   the phone's arrangement, with every link in view. */
+@media (min-width: 64rem) {
+	.nav {
+		order: 0;
+		flex-basis: auto;
+		margin-inline: auto 0;
+	}
+
+	.nav ul {
+		flex-wrap: wrap;
+		margin: 0;
+		padding: 0;
+		overflow-x: visible;
+	}
+}
+
+.strip {
+	padding: var(--space-2) var(--margin);
+	border-top: var(--rule-fine) solid var(--color-rule);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	font-variant-numeric: tabular-nums;
+}
+
+.strip:empty {
+	display: none;
+}
+
+.main {
+	padding: var(--space-7) var(--margin) var(--space-9);
+}
+
+.main:focus {
+	outline: none;
+}
+
+.footer {
+	overflow: hidden;
+	padding: var(--space-6) var(--margin) var(--space-7);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+}
+
+/* The site's name at display size, cropped by the right edge on purpose. */
+.mark {
+	font-family: var(--font-display);
+	font-size: var(--text-display);
+	font-weight: 900;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+
+.notes {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	max-width: var(--measure);
+	margin-top: var(--space-5);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	color: var(--color-ink-secondary);
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.name,
+	.nav a {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--control-height);
+	}
+
+	.nav a {
+		justify-content: center;
+		min-width: var(--control-height);
+	}
+}

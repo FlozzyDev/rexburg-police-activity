@@ -1,0 +1,32 @@
+.band {
+	margin-inline: calc(-1 * var(--margin));
+	padding: var(--space-8) var(--margin);
+	background: var(--band, transparent);
+	color: var(--band-ink, var(--color-ink));
+}
+
+/* The texture has a column (a strip on a phone) of its own, reaching the band's edges. */
+.textured {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.inner {
+	min-width: 0;
+}
+
+.texture {
+	min-height: var(--space-7);
+	margin: var(--space-6) calc(-1 * var(--margin)) calc(-1 * var(--space-8));
+}
+
+@media (min-width: 48rem) {
+	.textured {
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+		column-gap: var(--grid-gap);
+	}
+
+	.texture {
+		margin: calc(-1 * var(--space-8)) calc(-1 * var(--margin)) calc(-1 * var(--space-8)) 0;
+	}
+}

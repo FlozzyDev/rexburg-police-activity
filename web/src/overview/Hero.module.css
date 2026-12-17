@@ -1,0 +1,103 @@
+/* The first viewport, from under the header strip to the fold: the figure and its sentences, and
+   every report as a wall. --above is how far down the page the hero starts. */
+.hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-rows: auto auto auto minmax(50svh, 1fr) auto auto;
+	column-gap: var(--grid-gap);
+	min-height: calc(100svh - var(--above, 0px));
+	margin-top: calc(-1 * var(--space-7));
+	padding-block: var(--space-5);
+}
+
+.hero > * + * {
+	margin-top: var(--space-5);
+}
+
+.kicker {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.figure {
+	font-size: inherit;
+	line-height: inherit;
+}
+
+.lead,
+.share {
+	max-width: var(--measure);
+	font-size: var(--text-lead);
+	line-height: var(--leading-body);
+}
+
+.wall {
+	position: relative;
+	opacity: 0;
+	transition: opacity var(--duration-marks) var(--ease-enter);
+}
+
+.wall[data-colour="ink"] {
+	opacity: var(--dim);
+}
+
+.wall[data-colour="group"] {
+	opacity: 1;
+}
+
+/* Out of the flow, so the marks never change the size they are given. */
+.marks {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.caption {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+}
+
+/* On a wide screen the words keep the left columns and the wall runs the whole height of the
+   hero, past the grid's right edge to the window's. */
+@media (min-width: 64rem), (orientation: landscape) and (max-height: 30rem) and (min-width: 40rem) {
+	.hero {
+		grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+		grid-template-rows: auto auto auto auto 1fr auto;
+	}
+
+	.kicker,
+	.figure,
+	.lead,
+	.share,
+	.caption {
+		grid-column: 1 / span 4;
+	}
+
+	.share {
+		grid-row: 4;
+	}
+
+	.caption {
+		grid-row: 6;
+	}
+
+	.wall {
+		grid-column: 5 / -1;
+		grid-row: 1 / -1;
+		margin: 0 calc(-1 * var(--margin)) 0 0;
+	}
+
+	/* The wall is as wide as its weeks allow; it hangs from the top, beside the kicker. */
+	.marks {
+		justify-content: flex-start;
+	}
+}

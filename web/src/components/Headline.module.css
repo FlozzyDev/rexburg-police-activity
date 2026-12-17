@@ -1,0 +1,26 @@
+.headline {
+	font-family: var(--font-display);
+	font-weight: 900;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-transform: uppercase;
+	text-wrap: balance;
+	overflow-wrap: break-word;
+}
+
+.display {
+	font-size: var(--text-display);
+}
+
+.title {
+	font-size: var(--text-title);
+}
+
+.section {
+	font-size: var(--text-section);
+	font-weight: 800;
+}
+
+.word {
+	display: inline-block;
+}

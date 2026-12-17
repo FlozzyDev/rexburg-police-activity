@@ -1,0 +1,88 @@
+.calendar {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.weekdays,
+.days {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	gap: var(--unit-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.weekdays {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+}
+
+.day {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	min-height: var(--space-9);
+	padding: var(--space-1) var(--space-1) var(--space-2);
+	border-top: var(--rule-fine) solid var(--color-rule);
+}
+
+/* A day after the last report of a month still under way. */
+.later {
+	border-top-style: dashed;
+	color: var(--color-ink-secondary);
+}
+
+.number {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	font-variant-numeric: tabular-nums;
+}
+
+/* A phone's day is too narrow for the stamp: the busiest day's number is set in reverse instead. */
+.stamp {
+	display: none;
+	align-self: flex-start;
+}
+
+.busiest .number {
+	align-self: flex-start;
+	padding-inline: var(--space-1);
+	border-radius: var(--radius);
+	background: var(--color-ink);
+	color: var(--color-page);
+}
+
+.units {
+	display: flex;
+	flex-wrap: wrap;
+	align-content: flex-start;
+	gap: var(--unit-gap);
+}
+
+.unit {
+	width: var(--mark-small);
+	height: var(--mark-small);
+	border-radius: var(--radius);
+}
+
+@media (min-width: 48rem) {
+	.day {
+		padding-inline: var(--space-2);
+	}
+
+	.stamp {
+		display: block;
+	}
+
+	.busiest .number {
+		padding-inline: 0;
+		background: none;
+		color: inherit;
+	}
+}

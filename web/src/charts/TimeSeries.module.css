@@ -1,0 +1,54 @@
+.line,
+.partialLine {
+	fill: none;
+	stroke-width: var(--line-width);
+	stroke-linejoin: miter;
+	stroke-linecap: square;
+	transition: d var(--duration-filter) var(--ease-enter);
+}
+
+.line {
+	stroke: var(--color-ink);
+}
+
+.partialLine {
+	stroke: var(--color-ink-secondary);
+	stroke-dasharray: 4 3;
+}
+
+.marker,
+.hollow {
+	stroke-width: var(--marker-outline);
+	transition: transform var(--duration-filter) var(--ease-enter);
+}
+
+.marker {
+	fill: var(--color-ink);
+	stroke: var(--color-page);
+}
+
+.hollow {
+	fill: var(--color-page);
+	stroke: var(--color-ink);
+}
+
+.hatch line {
+	stroke: var(--color-ink-secondary);
+	stroke-width: var(--rule-fine);
+}
+
+.unpublishedLabel {
+	fill: var(--color-ink);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	paint-order: stroke;
+	stroke: var(--color-page);
+	stroke-width: var(--label-halo);
+}
+
+/* Keyboard focus outlines the month's band, which is also its hover target. */
+.month:focus-visible {
+	stroke: var(--color-ink);
+	stroke-width: var(--focus-width);
+}

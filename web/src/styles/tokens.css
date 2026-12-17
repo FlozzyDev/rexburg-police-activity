@@ -1,0 +1,168 @@
+/* Every value here comes from web/DESIGN.md. light-dark() picks by color-scheme, which follows
+   the system unless data-theme on <html> fixes it. The tokens are declared again on any element
+   with data-theme, so a panel can show the other theme (the style guide does). */
+:root,
+[data-theme] {
+	color-scheme: light dark;
+
+	--color-page: light-dark(#f3eee3, #15120f);
+	--color-surface: light-dark(#fbf8f1, #1e1a16);
+	--color-ink: light-dark(#14110f, #f1eadb);
+	--color-ink-secondary: light-dark(#6b645a, #a39b8d);
+	--color-rule: light-dark(#14110f, #3a342d);
+	--color-grid: light-dark(#d8d0bf, #2e2924);
+
+	--data-service: light-dark(#257de0, #338ced);
+	--data-traffic: light-dark(#f47230, #e76624);
+	--data-property: light-dark(#00b894, #00a888);
+	--data-disturbances: light-dark(#f2a600, #d28e05);
+	--data-welfare: light-dark(#ee7fac, #e24d8b);
+	--data-people: light-dark(#008a17, #0aac23);
+	--data-other: light-dark(#9aa0a6, #6b7178);
+
+	/* A field is a full-width band in a group's colour. Where ink on the mark colour falls short of
+	   5:1 the field is that colour stepped within its own hue: lighter in the light theme (service,
+	   people), darker in the dark theme (all seven, so pale ink reads on them). tokens.test.ts holds
+	   every pair to 5:1. */
+	--field-service: light-dark(#2e85e9, #0161b7);
+	--field-traffic: light-dark(#f47230, #a84202);
+	--field-property: light-dark(#00b894, #01705a);
+	--field-disturbances: light-dark(#f2a600, #855802);
+	--field-welfare: light-dark(#ee7fac, #b82068);
+	--field-people: light-dark(#239a2b, #027313);
+	--field-other: light-dark(#9aa0a6, #5d636a);
+
+	/* Text on each field, whichever of ink and paper passes 5:1 there (ink in every case). */
+	--on-field-service: var(--color-ink);
+	--on-field-traffic: var(--color-ink);
+	--on-field-property: var(--color-ink);
+	--on-field-disturbances: var(--color-ink);
+	--on-field-welfare: var(--color-ink);
+	--on-field-people: var(--color-ink);
+	--on-field-other: var(--color-ink);
+
+	--font-display: "Big Shoulders Display", "Arial Narrow", sans-serif-condensed, sans-serif;
+	--font-text: "Newsreader", Georgia, "Times New Roman", serif;
+	--font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+	--text-mega: clamp(5rem, 1.6rem + 17vw, 14rem);
+	--text-display: clamp(3rem, 1.8rem + 6vw, 6rem);
+	--text-title: clamp(2.5rem, 1.9rem + 3vw, 4rem);
+	--text-section: clamp(1.75rem, 1.45rem + 1.5vw, 2.5rem);
+	--text-lead: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+	--text-body: 1.125rem;
+	--text-mono: 0.875rem;
+	--text-small: 0.75rem;
+
+	--leading-display: 0.9;
+	--leading-heading: 1.1;
+	--leading-body: 1.55;
+	--leading-mono: 1.45;
+	--tracking-display: -0.01em;
+	--tracking-mono: 0.04em;
+	--underline-offset: 0.2em;
+
+	--rule-heavy: 4px;
+	--rule-section: 2px;
+	--rule-fine: 1px;
+	--line-width: 2.5px;
+	--marker-outline: 2px;
+	--label-halo: 6px;
+
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-5: 1.5rem;
+	--space-6: 2rem;
+	--space-7: 3rem;
+	--space-8: 4rem;
+	--space-9: 6rem;
+	--space-10: 9rem;
+
+	--grid-columns: 12;
+	--margin: clamp(1.5rem, 0.5rem + 4vw, 4rem);
+	--grid-gap: clamp(1rem, 0.6rem + 1.2vw, 1.5rem);
+	--measure: 62ch;
+	--hang: 11rem;
+	--control-height: 2.75rem;
+	--chip-height: 2.25rem;
+	--control-min: 12rem;
+	--control-max: 24rem;
+	--column-text-min: 10rem;
+	--mark-small: 0.625rem;
+	--unit-gap: 2px;
+
+	--radius: 2px;
+	--focus-width: 2px;
+
+	--ease-enter: cubic-bezier(0.2, 0.8, 0.2, 1);
+	--ease-exit: ease-in;
+	--duration-hover: 120ms;
+	--duration-out: 200ms;
+	--duration-in: 320ms;
+	--duration-filter: 300ms;
+	--duration-rule: 400ms;
+	--duration-bar: 450ms;
+	--duration-count: 600ms;
+	--duration-line: 700ms;
+	--duration-marks: 900ms;
+	--duration-reduced: 150ms;
+	--stagger-bar: 30ms;
+	--stagger-line: 120ms;
+	--stagger-unit: 8ms;
+	--dim: 0.35;
+
+	/* Names the first version's components and pages use; later page orders move off them. */
+	--font-serif: var(--font-text);
+	--font-sans: var(--font-mono);
+	--text-interface: var(--text-mono);
+	--color-hairline: var(--color-grid);
+	--color-axis: var(--color-ink-secondary);
+	--hairline: var(--rule-fine) solid var(--color-rule);
+}
+
+[data-theme="light"] {
+	color-scheme: light;
+}
+
+[data-theme="dark"] {
+	color-scheme: dark;
+}
+
+/* Paper is white when printed, in the light theme whatever the screen shows, and a group field
+   prints as plain ink on white. */
+@media print {
+	:root,
+	[data-theme] {
+		color-scheme: light;
+		--color-page: #fff;
+		--color-surface: #fff;
+		--field-service: #fff;
+		--field-traffic: #fff;
+		--field-property: #fff;
+		--field-disturbances: #fff;
+		--field-welfare: #fff;
+		--field-people: #fff;
+		--field-other: #fff;
+	}
+}
+
+/* On a touch screen a chip is as tall as a thumb needs, 44px. */
+@media (pointer: coarse) {
+	:root,
+	[data-theme] {
+		--chip-height: var(--control-height);
+	}
+}
+
+/* A phone on its side is wide but short: the largest type is sized by the height, so a headline
+   or figure leaves room for what it heads. */
+@media (orientation: landscape) and (max-height: 30rem) {
+	:root,
+	[data-theme] {
+		--text-mega: clamp(3.5rem, 24vh, 6rem);
+		--text-display: clamp(2.5rem, 15vh, 4rem);
+		--text-title: clamp(2rem, 12vh, 3rem);
+	}
+}

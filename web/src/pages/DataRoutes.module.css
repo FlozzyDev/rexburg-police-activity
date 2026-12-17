@@ -1,0 +1,131 @@
+.routes {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-7);
+}
+
+.list {
+	display: flex;
+	flex-direction: column;
+	padding: 0;
+	border-top: var(--rule-section) solid var(--color-rule);
+	list-style: none;
+}
+
+.entry {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-3);
+	padding-block: var(--space-4);
+	border-bottom: var(--rule-fine) solid var(--color-rule);
+}
+
+.route {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: var(--space-3);
+	font-family: var(--font-mono);
+	font-size: var(--text-body);
+	font-weight: 500;
+}
+
+.method,
+.kept {
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.method {
+	color: var(--color-ink-secondary);
+}
+
+.kept {
+	padding: 0 var(--space-1);
+	border: var(--rule-fine) solid var(--color-ink-secondary);
+	border-radius: var(--radius);
+	font-weight: 400;
+}
+
+.what {
+	max-width: var(--measure);
+}
+
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-3);
+}
+
+.path {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	overflow-wrap: anywhere;
+}
+
+.meta {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	color: var(--color-ink-secondary);
+}
+
+.example {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	min-width: 0;
+}
+
+.code {
+	overflow-x: auto;
+	padding: var(--space-4);
+	background: var(--color-surface);
+	border-left: var(--rule-heavy) solid var(--color-ink);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+}
+
+.limits ul {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	max-width: var(--measure);
+	padding-left: var(--space-5);
+}
+
+.limitsTitle {
+	margin-bottom: var(--space-3);
+	padding-top: var(--space-2);
+	border-top: var(--rule-heavy) solid var(--color-rule);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+@media (min-width: 64rem) {
+	.routes {
+		grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+		column-gap: calc(var(--grid-gap) * 2);
+		align-items: start;
+	}
+
+	.limits {
+		position: sticky;
+		top: var(--space-5);
+	}
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.path {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--control-height);
+	}
+}

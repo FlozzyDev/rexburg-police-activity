@@ -1,0 +1,23 @@
+.notice {
+	max-width: var(--measure);
+	padding: var(--space-4) 0 var(--space-4) var(--space-5);
+	border-left: var(--rule-heavy) solid var(--color-ink);
+}
+
+.title {
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.body {
+	margin-top: var(--space-2);
+	color: var(--color-ink-secondary);
+}
+
+/* On a group's field secondary ink would fall short; the field's text colour is used. */
+.body.onField {
+	color: inherit;
+}

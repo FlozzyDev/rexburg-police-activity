@@ -1,0 +1,177 @@
+/* Page changes (web/DESIGN.md, Motion). TransitionRouter sets data-move on <html> for the length
+   of one change: the direction, or "reduce" when the reader asked for less motion. When the header
+   is in view on both pages it sets data-header too, and the header keeps still while the page
+   under it moves. */
+html[data-header="still"] [data-site-header] {
+	view-transition-name: site-header;
+}
+
+::view-transition-old(root) {
+	animation: var(--duration-out) var(--ease-exit) both fade-out;
+}
+
+::view-transition-new(root) {
+	animation: var(--duration-in) var(--ease-enter) both fade-in;
+}
+
+/* A shared element (a month tile, a group band) moves and resizes into its place on the new page. */
+::view-transition-group(*) {
+	animation-duration: var(--duration-in);
+	animation-timing-function: var(--ease-enter);
+}
+
+/* A box keeps its words at their own size while it grows: the old words fade, the new ones are
+   already set at their final size, so nothing jumps when the change ends. */
+::view-transition-group(*.shared-box) {
+	overflow: clip;
+}
+
+::view-transition-old(*.shared-box),
+::view-transition-new(*.shared-box) {
+	height: 100%;
+	object-fit: none;
+	object-position: left top;
+}
+
+::view-transition-old(*.shared-box) {
+	animation: var(--duration-out) var(--ease-exit) both fade-out;
+}
+
+::view-transition-new(*.shared-box) {
+	animation: var(--duration-in) var(--ease-enter) both fade-in;
+}
+
+/* Deeper: the new page rises over the old. Shallower: the page sinks back to show the one under it. */
+html[data-move="deeper"]::view-transition-new(root) {
+	animation: var(--duration-in) var(--ease-enter) both rise-in;
+}
+
+html[data-move="shallower"]::view-transition-old(root) {
+	z-index: 1;
+	animation: var(--duration-out) var(--ease-exit) both sink-out;
+}
+
+/* Sideways: one edge crosses the page, in the header's order. */
+html[data-move="forward"]::view-transition-old(root) {
+	animation: var(--duration-in) var(--ease-enter) both wipe-off-left;
+}
+
+html[data-move="forward"]::view-transition-new(root) {
+	animation: var(--duration-in) var(--ease-enter) both wipe-on-right;
+}
+
+html[data-move="backward"]::view-transition-old(root) {
+	animation: var(--duration-in) var(--ease-enter) both wipe-off-right;
+}
+
+html[data-move="backward"]::view-transition-new(root) {
+	animation: var(--duration-in) var(--ease-enter) both wipe-on-left;
+}
+
+/* Month to month: time runs left to right, so a later month comes in from the right. */
+html[data-move="later"]::view-transition-old(root) {
+	animation: var(--duration-out) var(--ease-exit) both slide-off-left;
+}
+
+html[data-move="later"]::view-transition-new(root) {
+	animation: var(--duration-in) var(--ease-enter) both slide-on-right;
+}
+
+html[data-move="earlier"]::view-transition-old(root) {
+	animation: var(--duration-out) var(--ease-exit) both slide-off-right;
+}
+
+html[data-move="earlier"]::view-transition-new(root) {
+	animation: var(--duration-in) var(--ease-enter) both slide-on-left;
+}
+
+/* Less motion: no shared elements and no direction, only a short cross-fade of the whole page. */
+/* biome-ignore-start lint/complexity/noImportantStyles: a name set inline on an element must give way to the reader's request. */
+html[data-move="reduce"] * {
+	view-transition-name: none !important;
+}
+/* biome-ignore-end lint/complexity/noImportantStyles: as above. */
+
+html[data-move="reduce"]::view-transition-old(root),
+html[data-move="reduce"]::view-transition-new(root) {
+	animation-duration: var(--duration-reduced);
+	animation-timing-function: linear;
+}
+
+@keyframes fade-out {
+	to {
+		opacity: 0;
+	}
+}
+
+@keyframes fade-in {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes rise-in {
+	from {
+		opacity: 0;
+		transform: translateY(var(--space-9));
+	}
+}
+
+@keyframes sink-out {
+	to {
+		opacity: 0;
+		transform: translateY(var(--space-9));
+	}
+}
+
+@keyframes wipe-off-left {
+	to {
+		clip-path: inset(0 100% 0 0);
+	}
+}
+
+@keyframes wipe-on-right {
+	from {
+		clip-path: inset(0 0 0 100%);
+	}
+}
+
+@keyframes wipe-off-right {
+	to {
+		clip-path: inset(0 0 0 100%);
+	}
+}
+
+@keyframes wipe-on-left {
+	from {
+		clip-path: inset(0 100% 0 0);
+	}
+}
+
+@keyframes slide-off-left {
+	to {
+		opacity: 0;
+		transform: translateX(calc(-1 * var(--space-9)));
+	}
+}
+
+@keyframes slide-on-right {
+	from {
+		opacity: 0;
+		transform: translateX(var(--space-9));
+	}
+}
+
+@keyframes slide-off-right {
+	to {
+		opacity: 0;
+		transform: translateX(var(--space-9));
+	}
+}
+
+@keyframes slide-on-left {
+	from {
+		opacity: 0;
+		transform: translateX(calc(-1 * var(--space-9)));
+	}
+}

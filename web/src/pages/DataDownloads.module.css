@@ -1,0 +1,70 @@
+.reserve {
+	min-height: calc(var(--space-9) * 2);
+}
+
+.downloads {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+}
+
+.ledger {
+	display: flex;
+	flex-direction: column;
+	padding: 0;
+	border-top: var(--rule-section) solid var(--color-rule);
+	list-style: none;
+}
+
+/* Phone: the name and count on one line, the two files under them in equal halves. */
+.line {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	align-items: center;
+	gap: var(--space-2) var(--space-4);
+	padding-block: var(--space-3);
+	border-bottom: var(--rule-fine) solid var(--color-rule);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	letter-spacing: var(--tracking-mono);
+	font-variant-numeric: tabular-nums;
+}
+
+.title {
+	text-transform: uppercase;
+}
+
+.all .title {
+	font-weight: 500;
+}
+
+.all {
+	border-bottom-width: var(--rule-section);
+}
+
+.rows {
+	text-align: right;
+}
+
+.file {
+	display: flex;
+	align-items: center;
+	gap: var(--space-3);
+}
+
+.size {
+	font-size: var(--text-small);
+	color: var(--color-ink-secondary);
+}
+
+.status {
+	min-height: var(--space-5);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+}
+
+@media (min-width: 48rem) {
+	.line {
+		grid-template-columns: minmax(0, 3fr) minmax(0, 2fr) minmax(0, 3fr) minmax(0, 3fr);
+	}
+}

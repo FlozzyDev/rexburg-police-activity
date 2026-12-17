@@ -1,0 +1,151 @@
+.page {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-8);
+}
+
+.hero {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.heroTop {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--space-5) var(--grid-gap);
+}
+
+/* The month and year at mega size, a line each. SEPTEMBER, the longest name, is about 4.8em wide
+   in the display face, so on a phone the size steps down until it fits between the margins. */
+.headline {
+	width: fit-content;
+	font-family: var(--font-display);
+	font-size: min(var(--text-mega), calc((100vw - 2 * var(--margin)) / 4.8));
+	font-weight: 900;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	text-transform: uppercase;
+}
+
+.headline span {
+	display: block;
+}
+
+.figure {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+}
+
+.figureValue {
+	display: block;
+	width: fit-content;
+}
+
+.figureLabel {
+	max-width: 24ch;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+}
+
+.lead {
+	max-width: var(--measure);
+	font-size: var(--text-lead);
+	line-height: var(--leading-body);
+}
+
+.reserve {
+	min-height: 100svh;
+}
+
+.groups {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.groupChanges {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-2) var(--grid-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 64rem) {
+	.groupChanges {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.groupChanges li {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0 var(--space-2);
+	max-width: var(--measure);
+}
+
+.mark {
+	flex: none;
+	width: var(--space-3);
+	height: var(--space-3);
+	border-radius: var(--radius);
+}
+
+.groupName {
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.changes,
+.failed {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.failed {
+	align-items: flex-start;
+	gap: var(--space-3);
+}
+
+.prose {
+	max-width: var(--measure);
+}
+
+.nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-4) var(--space-6);
+	padding-top: var(--space-5);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+}
+
+.step {
+	font-weight: 500;
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.nav > a {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--control-height);
+	}
+}

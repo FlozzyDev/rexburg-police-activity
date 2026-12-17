@@ -1,0 +1,58 @@
+.field {
+	display: inline-flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	min-width: var(--control-min);
+	max-width: var(--control-max);
+}
+
+.label {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	line-height: var(--leading-heading);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.hint {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	color: var(--color-ink-secondary);
+}
+
+.field input,
+.field select {
+	width: 100%;
+	min-height: var(--control-height);
+	padding: var(--space-2) var(--space-3);
+	border: 0;
+	border-bottom: var(--rule-section) solid var(--color-ink);
+	border-radius: var(--radius) var(--radius) 0 0;
+	background: var(--color-surface);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	line-height: var(--leading-body);
+}
+
+.field input:hover,
+.field select:hover {
+	background: var(--color-page);
+}
+
+.field input::placeholder {
+	color: var(--color-ink-secondary);
+}
+
+/* A date box keeps its focus inside its own parts, so the ring is drawn on the box itself. */
+.field input:focus,
+.field select:focus {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: var(--focus-width);
+}
+
+.field input::-webkit-calendar-picker-indicator:focus-visible {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: var(--focus-width);
+}

@@ -1,0 +1,89 @@
+/* On a phone the seal sits above the text; from a tablet up it hangs in the margin column. */
+.entry {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	gap: var(--space-3);
+	padding-block: var(--space-5);
+	border-top: var(--rule-fine) solid var(--color-rule);
+	scroll-margin-top: var(--space-9);
+}
+
+/* The square is sized for the largest classification, so every seal is drawn to one scale. */
+.seal {
+	width: var(--space-10);
+	max-width: 100%;
+}
+
+.text {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	min-width: 0;
+	max-width: var(--measure);
+}
+
+.name {
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	overflow-wrap: anywhere;
+}
+
+.count,
+.label {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+	font-variant-numeric: tabular-nums;
+}
+
+.label {
+	margin-top: var(--space-2);
+}
+
+.summary {
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
+}
+
+.typical {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-1);
+	padding-left: var(--space-5);
+}
+
+.note {
+	color: var(--color-ink-secondary);
+}
+
+.link {
+	margin-top: var(--space-2);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+}
+
+@media (min-width: 48rem) {
+	.entry {
+		grid-template-columns: var(--hang) minmax(0, 1fr);
+		gap: var(--grid-gap);
+	}
+
+	.seal {
+		width: var(--hang);
+	}
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.link a {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--control-height);
+	}
+}

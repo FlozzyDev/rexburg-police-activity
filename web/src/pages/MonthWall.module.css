@@ -1,0 +1,155 @@
+.wall {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-8);
+}
+
+.year {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+}
+
+.yearHead {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-2) var(--space-5);
+	padding-top: var(--space-3);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+}
+
+.total,
+.note {
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	font-variant-numeric: tabular-nums;
+}
+
+.tiles {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: var(--grid-gap);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+@media (min-width: 48rem) {
+	.tiles {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
+@media (min-width: 80rem) {
+	.tiles {
+		grid-template-columns: repeat(6, minmax(0, 1fr));
+	}
+}
+
+.tile {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	height: 100%;
+	padding: var(--space-3) var(--space-3) var(--space-4);
+	border-top: var(--rule-section) solid var(--color-ink);
+	color: inherit;
+	text-decoration: none;
+	transition: background-color var(--duration-hover) var(--ease-enter);
+}
+
+.tile:hover {
+	background: var(--color-surface);
+}
+
+.name {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.figure {
+	align-self: flex-start;
+	font-family: var(--font-display);
+	font-size: var(--text-display);
+	font-weight: 900;
+	line-height: var(--leading-display);
+	letter-spacing: var(--tracking-display);
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+/* The count against the largest month: a thick ink bar, hollow for the month still under way. */
+.scale {
+	display: block;
+	margin-top: auto;
+	padding-top: var(--space-2);
+}
+
+.bar {
+	display: block;
+	height: var(--space-2);
+	border-radius: var(--radius);
+	background: var(--color-ink);
+}
+
+.partial .bar {
+	background: transparent;
+	border: var(--rule-section) solid var(--color-ink);
+}
+
+.note {
+	font-size: var(--text-small);
+	color: var(--color-ink-secondary);
+}
+
+.stamp {
+	align-self: flex-start;
+}
+
+/* The unpublished year: one hatched band across the grid, never twelve empty tiles. */
+.unpublished {
+	position: relative;
+	display: flex;
+	align-items: center;
+	min-height: var(--space-10);
+	padding: var(--space-5);
+	border-top: var(--rule-heavy) solid var(--color-ink);
+}
+
+.hatch {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+}
+
+.hatch line {
+	stroke: var(--color-ink-secondary);
+	stroke-width: var(--rule-fine);
+}
+
+.unpublishedText {
+	position: relative;
+	padding: var(--space-2) var(--space-3);
+	background: var(--color-page);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.unpublishedYear {
+	font-family: var(--font-display);
+	font-size: var(--text-section);
+	font-weight: 900;
+	letter-spacing: var(--tracking-display);
+}

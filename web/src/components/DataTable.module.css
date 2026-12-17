@@ -1,0 +1,81 @@
+/* A ledger: no box, a heavy rule over the columns, fine rules between entries. */
+.box {
+	min-width: 0;
+}
+
+.scroll {
+	overflow-x: auto;
+	border-top: var(--rule-heavy) solid var(--color-ink);
+}
+
+.caption {
+	padding-bottom: var(--space-2);
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+}
+
+.table {
+	width: 100%;
+	font-family: var(--font-text);
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
+	font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+	padding: var(--space-2) var(--space-4) var(--space-2) 0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.table th {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	vertical-align: bottom;
+	border-bottom: var(--rule-section) solid var(--color-rule);
+}
+
+/* Dates and figures are data: mono, like the ledger's first column. */
+.table td:first-child,
+.table td.numeric {
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	line-height: var(--leading-body);
+	padding-top: calc(var(--space-2) + 0.15em);
+}
+
+.table th.numeric,
+.table td.numeric {
+	text-align: right;
+}
+
+.table th:last-child,
+.table td:last-child {
+	padding-right: 0;
+}
+
+/* Headings may wrap so a table fits a phone; a figure never breaks. */
+.table td.numeric,
+.sort {
+	white-space: nowrap;
+}
+
+.sort {
+	color: var(--color-ink-secondary);
+}
+
+.table tbody tr:not(:first-child) {
+	border-top: var(--rule-fine) solid var(--color-grid);
+}
+
+.table tbody tr:hover td {
+	background: var(--color-surface);
+}

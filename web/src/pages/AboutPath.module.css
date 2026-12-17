@@ -1,0 +1,125 @@
+.path {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	padding: 0;
+	list-style: none;
+}
+
+/* On a phone the line runs down a narrow column beside each step. */
+.step {
+	display: grid;
+	grid-template-columns: var(--mark-small) minmax(0, 1fr);
+	grid-template-rows: auto 1fr;
+	column-gap: var(--space-4);
+}
+
+.line {
+	grid-row: 1 / -1;
+	width: var(--mark-small);
+	height: 100%;
+	min-height: var(--space-7);
+	overflow: visible;
+}
+
+.across,
+.down {
+	stroke: var(--color-ink);
+	stroke-width: var(--rule-section);
+}
+
+.across {
+	display: none;
+}
+
+.node {
+	fill: var(--color-ink);
+	rx: var(--radius);
+}
+
+.label {
+	grid-column: 2;
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	margin-top: calc(-1 * var(--space-1));
+}
+
+.number {
+	color: var(--color-ink-secondary);
+	font-variant-numeric: tabular-nums;
+}
+
+.text {
+	grid-column: 2;
+	padding: var(--space-2) 0 var(--space-6);
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
+}
+
+/* Wide: three steps to a row, one line running across each row. */
+@media (min-width: 64rem) {
+	.path {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		row-gap: var(--space-6);
+	}
+
+	.step {
+		grid-template-columns: minmax(0, 1fr);
+		grid-template-rows: auto auto 1fr;
+		row-gap: var(--space-3);
+	}
+
+	.line {
+		grid-row: 1;
+		width: 100%;
+		height: var(--mark-small);
+		min-height: 0;
+	}
+
+	.across {
+		display: inline;
+	}
+
+	.down {
+		display: none;
+	}
+
+	.label,
+	.text {
+		grid-column: 1;
+		margin-top: 0;
+		padding: 0 var(--space-4) 0 0;
+	}
+}
+
+/* The refusal rules under the path, at the reading measure. */
+.refusalsTitle {
+	margin: var(--space-6) 0 var(--space-3);
+	font-family: var(--font-mono);
+	font-size: var(--text-mono);
+	font-weight: 500;
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.refusals,
+.refusalsNote {
+	max-width: var(--measure);
+	font-size: var(--text-body);
+	line-height: var(--leading-body);
+}
+
+.refusals {
+	display: grid;
+	gap: var(--space-2);
+	margin: 0;
+	padding-left: var(--space-5);
+}
+
+.refusalsNote {
+	margin-top: var(--space-4);
+	color: var(--color-ink-secondary);
+}

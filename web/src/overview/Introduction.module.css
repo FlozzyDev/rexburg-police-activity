@@ -1,0 +1,170 @@
+.intro {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-4);
+}
+
+.head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-3) var(--space-6);
+	padding-top: var(--space-3);
+	border-top: var(--rule-section) solid var(--color-rule);
+}
+
+.heading {
+	font-size: var(--text-section);
+}
+
+.skip {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.body {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+}
+
+/* On a phone the stage holds the top of the screen and the steps pass under it. */
+.stage {
+	position: sticky;
+	z-index: 1;
+	top: 0;
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	height: 58svh;
+	padding-block: var(--space-4) var(--space-2);
+	background: var(--color-page);
+	border-bottom: var(--rule-fine) solid var(--color-rule);
+}
+
+/* The marks stand on the foot of the stage, just above the Raise control, so every arrangement
+   (and the raised skyline) rises from one baseline into the open space above it. */
+.marks {
+	position: relative;
+	flex: 1;
+	min-height: 0;
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+.fallback {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-5);
+	max-height: 100%;
+	overflow-y: auto;
+}
+
+.caption {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+	color: var(--color-ink-secondary);
+}
+
+.steps {
+	padding: 0;
+	list-style: none;
+}
+
+.step {
+	min-height: 80svh;
+}
+
+.step:last-child {
+	min-height: 60svh;
+}
+
+/* The words of a step stay just below the stage while their step passes. */
+.panel {
+	position: sticky;
+	top: calc(58svh + var(--space-4));
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-3);
+	max-width: var(--measure);
+	padding-block: var(--space-4) var(--space-6);
+	background: var(--color-page);
+}
+
+.label {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	font-weight: 500;
+	line-height: var(--leading-mono);
+	letter-spacing: var(--tracking-mono);
+	text-transform: uppercase;
+}
+
+.text {
+	font-size: var(--text-lead);
+	line-height: var(--leading-body);
+}
+
+/* On a wide screen the steps run down the left columns and the stage holds the right. A phone on
+   its side takes this form too: a stage of 58% above the steps would leave them no room. */
+@media (min-width: 64rem), (orientation: landscape) and (max-height: 30rem) and (min-width: 40rem) {
+	.body {
+		grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+		column-gap: var(--grid-gap);
+	}
+
+	.stage {
+		grid-column: 5 / -1;
+		grid-row: 1;
+		align-self: start;
+		height: 100svh;
+		padding-block: var(--space-6);
+		border-bottom: 0;
+	}
+
+	.steps {
+		grid-column: 1 / span 4;
+		grid-row: 1;
+	}
+
+	.step {
+		min-height: 100svh;
+	}
+
+	.step:last-child {
+		min-height: 70svh;
+	}
+
+	.panel {
+		top: 30svh;
+		padding-top: var(--space-3);
+		border-top: var(--rule-heavy) solid var(--color-ink);
+	}
+}
+
+/* On a touch screen a thumb needs 44px each way (--control-height). */
+@media (pointer: coarse) {
+	.skip {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--control-height);
+	}
+}
+
+/* On a phone on its side the step's words are at reading size and scroll with their step: a
+   window this short cannot hold a whole step still beside the stage. */
+@media (orientation: landscape) and (max-height: 30rem) and (min-width: 40rem) {
+	.panel {
+		position: static;
+	}
+
+	.text {
+		font-size: var(--text-body);
+	}
+}

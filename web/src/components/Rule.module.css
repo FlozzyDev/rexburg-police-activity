@@ -1,0 +1,19 @@
+.rule {
+	border: 0;
+	border-top-style: solid;
+	border-top-color: var(--color-rule);
+	transform-origin: left center;
+}
+
+.heavy {
+	border-top-width: var(--rule-heavy);
+	border-top-color: var(--color-ink);
+}
+
+.section {
+	border-top-width: var(--rule-section);
+}
+
+.fine {
+	border-top-width: var(--rule-fine);
+}

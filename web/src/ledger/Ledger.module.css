@@ -1,0 +1,73 @@
+.ledger {
+	position: relative;
+	width: 100%;
+}
+
+.canvas {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	touch-action: manipulation;
+}
+
+.canvas:focus-visible {
+	outline: var(--focus-width) solid var(--color-ink);
+	outline-offset: var(--space-1);
+}
+
+.probe {
+	position: absolute;
+	visibility: hidden;
+	pointer-events: none;
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+}
+
+.card {
+	position: absolute;
+	z-index: 1;
+	width: min(20rem, 80%);
+	padding: var(--space-3) var(--space-4);
+	background: var(--color-surface);
+	border-top: var(--rule-section) solid var(--color-ink);
+	border-bottom: var(--rule-fine) solid var(--color-rule);
+	pointer-events: none;
+}
+
+.card[data-pinned] {
+	border-top-width: var(--rule-heavy);
+}
+
+.date,
+.classification {
+	font-family: var(--font-mono);
+	font-size: var(--text-small);
+	letter-spacing: var(--tracking-mono);
+	line-height: var(--leading-mono);
+}
+
+.date {
+	color: var(--color-ink-secondary);
+}
+
+.classification {
+	display: flex;
+	align-items: center;
+	gap: var(--space-2);
+	margin-top: var(--space-1);
+	font-weight: 500;
+}
+
+.mark {
+	flex: none;
+	width: var(--mark-small);
+	height: var(--mark-small);
+	border-radius: var(--radius);
+}
+
+.synopsis {
+	margin-top: var(--space-2);
+	font-family: var(--font-text);
+	font-size: var(--text-mono);
+	line-height: var(--leading-body);
+}

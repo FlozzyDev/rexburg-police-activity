@@ -1,0 +1,4 @@
+/* The wall's room while the overview is on its way, so the footer does not jump up and back. */
+.reserve {
+	min-height: 100svh;
+}
